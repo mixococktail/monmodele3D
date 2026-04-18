@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="theme-color" content="#0a0d1a" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<title>Æthergarde — Royaumes des Onze</title>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<div id="boot">
+  <div class="boot-logo">
+    <div class="boot-rune"></div>
+    <h1>ÆTHERGARDE</h1>
+    <p>Royaumes des Onze</p>
+    <div class="boot-bar"><div class="boot-fill"></div></div>
+  </div>
+</div>
+
+<div id="game" hidden>
+  <canvas id="stage"></canvas>
+  <div id="ui-layer"></div>
+  <div id="overlay-layer"></div>
+  <div id="toast"></div>
+</div>
+
+<!-- Data layer -->
+<script src="assets/js/data/classes.js"></script>
+<script src="assets/js/data/maps.js"></script>
+<script src="assets/js/data/monsters.js"></script>
+<script src="assets/js/data/items.js"></script>
+
+<!-- Engine -->
+<script src="assets/js/engine/state.js"></script>
+<script src="assets/js/engine/input.js"></script>
+<script src="assets/js/engine/renderer.js"></script>
+<script src="assets/js/engine/fx.js"></script>
+
+<!-- UI -->
+<script src="assets/js/ui/hud.js"></script>
+<script src="assets/js/ui/spellbook.js"></script>
+<script src="assets/js/ui/menu.js"></script>
+
+<!-- Scenes -->
+<script src="assets/js/scenes/classSelect.js"></script>
+<script src="assets/js/scenes/exploration.js"></script>
+<script src="assets/js/scenes/combat.js"></script>
+<script src="assets/js/scenes/dropScreen.js"></script>
+
+<!-- Main -->
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
